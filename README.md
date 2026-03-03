@@ -13,18 +13,18 @@ Deep learning pipeline for seizure detection from EEG signals. This repository c
 * Data preprocessing + model implementation in progress
 
 ## **Planned Approach**
-1. Data Preprocessing**
+1. Data Preprocessing
    - Apply bandpass filtering to reduce noise
    - Normalize EEG signals
    - Segment continuous recordings into fixed-length time windows
    - Generate seizure vs non-seizure labels for each segment
 
-2. Model Development**
+2. Model Development
    - Implement a baseline classifier for comparison
    - Develop a 1D CNN model for seizure classification
    - Address class imbalance using appropriate techniques
 
-3. Model Evaluation**
+3. Model Evaluation
    - Evaluate performance using Accuracy, Precision, Recall, and F1-score
    - Analyze confusion matrix
    - Compare baseline vs CNN performance
